@@ -34,19 +34,3 @@ TANICO adalah aplikasi Android marketplace yang menghubungkan petani/penjual lim
     └── migrations/
 ```
 
-## Start here
-
-1. Baca `AGENTS.md`.
-2. Baca `docs/architecture/system-overview.md`.
-3. Baca `docs/architecture/application-architecture.md`.
-4. Baca `docs/database/database-design.md` dan `docs/database/table-definitions.md`.
-5. Baca spesifikasi fitur terkait sebelum mengimplementasikannya.
-6. Periksa status `Proposed`, `Agreed`, dan `Open decision` dalam dokumentasi.
-
-## Status dokumen
-
-Dokumentasi ini merupakan baseline awal berdasarkan laporan proyek dan keputusan teknis yang sudah disampaikan. Detail yang belum diputuskan ditandai secara eksplisit dan tidak boleh diasumsikan oleh programmer atau AI agent.
-
-## Important
-
-Folder `app/` tidak disertakan karena project Android Studio belum dibuat. Setelah project dibuat, pindahkan/merge isi folder dokumentasi ini ke root repository. Jangan mengganti konfigurasi Gradle yang dihasilkan Android Studio tanpa alasan teknis.
